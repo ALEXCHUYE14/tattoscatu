@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tattocatu.vercel.app/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://tattocatu.vercel.app/img/tatuaje-frase-confia-en-dios.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattocatu.vercel.app/img/tatuaje-flor-blackwork.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattocatu.vercel.app/img/tatuaje-mariposas-rojas-cuello.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattocatu.vercel.app/img/tatuaje-cruces-iniciales-muneca.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattocatu.vercel.app/img/tatuaje-anime-lineal.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattocatu.vercel.app/img/flyer-tattoo-catu.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattocatu.vercel.app/img/estudio-tattoo-catu-catacaos.jpg</image:loc></image:image>
+  </url>
+</urlset>
